@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard • Dee Writes</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Dee <span>Writes</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="articles.html">Articles</a>
+            <a href="dashboard.html" class="btn-login">Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- DASHBOARD SECTION -->
+    <section class="dashboard-section">
+        <div class="dashboard-container">
+            <h2>Create New Article</h2>
+            <form id="createPostForm" enctype="multipart/form-data">
+                <label for="title">Article Title</label>
+                <input type="text" id="title" placeholder="Enter article title" required>
+
+                <label for="content">Content</label>
+                <textarea id="content" placeholder="Write your article..." rows="10" required></textarea>
+
+                <label for="image">Feature Image</label>
+                <input type="file" id="image" accept="image/*" required>
+
+                <button type="submit" class="btn-main">Publish Article</button>
+            </form>
+        </div>
+    </section>
+    <section class="dashboard-articles">
+    <h2>Your Articles</h2>
+    <div id="dashboardArticles"></div>
+</section>
+
+
+    <!-- FLOATING SOCIAL MEDIA BAR -->
+    <div class="floating-social">
+        <a href="#" class="wa" target="_blank">💬</a>
+        <a href="#" class="fb" target="_blank">📘</a>
+        <a href="#" class="ig" target="_blank">📸</a>
+        <a href="#" class="tw" target="_blank">🐦</a>
+        <a href="#" class="li" target="_blank">🔗</a>
+    </div>
+
+    <!-- JS -->
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

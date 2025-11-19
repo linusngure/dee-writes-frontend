@@ -1,0 +1,457 @@
+/* -------------------
+   GLOBAL THEME COLORS
+-------------------- */
+:root {
+    --pink: #F9DDE2;
+    --navy: #1A1E3D;
+    --gold: #E4B363;
+    --white: #FFFFFF;
+    --gray: #F7F7F7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--white);
+    color: var(--navy);
+}
+
+/* -------------------
+      NAVBAR
+-------------------- */
+
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+    background: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--navy);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--gold);
+}
+
+.btn-login {
+    padding: 8px 18px;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 20px;
+}
+
+/* -------------------
+      HERO SECTION
+-------------------- */
+
+.hero {
+    height: 90vh;
+    background: var(--pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 60px;
+    color: var(--navy);
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+    color: var(--navy);
+}
+
+.btn-main {
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: var(--gold);
+}
+
+/* -------------------
+   FLOATING SOCIAL BAR
+-------------------- */
+
+.floating-social {
+    position: fixed;
+    right: 10px;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 150;
+}
+
+.floating-social a {
+    width: 45px;
+    height: 45px;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.floating-social a:hover {
+    background: var(--gold);
+}
+/* -------------------
+      PAGE HEADER
+-------------------- */
+.page-header {
+    padding: 80px 20px;
+    text-align: center;
+    background: var(--pink);
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: var(--navy);
+}
+
+.page-header p {
+    margin-top: 10px;
+    color: var(--navy);
+    font-size: 18px;
+}
+
+/* -------------------
+    ARTICLES GRID
+-------------------- */
+.articles-grid {
+    padding: 50px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.article-card {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+}
+
+.article-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.article-card-content {
+    padding: 20px;
+}
+
+.article-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--navy);
+}
+
+.article-card p {
+    margin-top: 10px;
+    color: #444;
+    font-size: 15px;
+}
+
+.article-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.article-card a:hover {
+    color: var(--gold);
+}
+/* -------------------
+      SINGLE ARTICLE
+-------------------- */
+.article-page {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 0 20px;
+    line-height: 1.8;
+}
+
+.article-page img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.article-page h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.article-page .meta {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.article-page p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+/* -------------------
+      AUTH SECTION
+-------------------- */
+.auth-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    min-height: 80vh;
+    background: var(--pink);
+}
+
+.auth-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-container h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 25px;
+    color: var(--navy);
+}
+
+.auth-container form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-align: left;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.auth-container form input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.auth-container form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background: var(--navy);
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-container form button:hover {
+    background: var(--gold);
+}
+
+.auth-container p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-container p a {
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-container p a:hover {
+    color: var(--gold);
+}
+/* -------------------
+      DASHBOARD PAGE
+-------------------- */
+.dashboard-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 20px;
+    min-height: 80vh;
+    background: var(--pink);
+}
+
+.dashboard-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.dashboard-container h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 25px;
+    color: var(--navy);
+    text-align: center;
+}
+
+.dashboard-container form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.dashboard-container form input,
+.dashboard-container form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.dashboard-container form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background: var(--navy);
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dashboard-container form button:hover {
+    background: var(--gold);
+}
+/* -------------------
+      ABOUT HERO
+-------------------- */
+.about-hero {
+    background: var(--pink);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: var(--navy);
+}
+
+.about-hero p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: var(--navy);
+}
+
+/* -------------------
+      ABOUT CONTENT
+-------------------- */
+.about-content {
+    padding: 80px 20px;
+    background: var(--white);
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-img {
+    flex: 1 1 300px;
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 2 1 400px;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}

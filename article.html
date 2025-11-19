@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article • Dee Writes</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Dee <span>Writes</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="articles.html">Articles</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- SINGLE ARTICLE -->
+    <section class="article-section">
+        <div class="article-container" id="articleContainer">
+            <!-- Article content will be loaded here dynamically -->
+        </div>
+    </section>
+    <section class="comments-section">
+    <h3>Comments</h3>
+    <div id="commentsContainer"></div>
+
+    <h4>Leave a Comment</h4>
+    <form id="commentForm">
+        <input type="text" id="commentName" placeholder="Your name" required><br>
+        <textarea id="commentMessage" placeholder="Your comment" required></textarea><br>
+        <button type="submit">Post Comment</button>
+    </form>
+</section>
+
+
+    <!-- FLOATING SOCIAL MEDIA -->
+    <!-- FLOATING SOCIAL MEDIA -->
+<div class="floating-social">
+    <a href="#" class="wa" id="shareWhatsapp" target="_blank">💬</a>
+    <a href="#" class="fb" id="shareFacebook" target="_blank">📘</a>
+    <a href="#" class="tw" id="shareTwitter" target="_blank">🐦</a>
+    <a href="#" class="li" id="shareLinkedIn" target="_blank">🔗</a>
+</div>
+
+
+    <!-- JS -->
+    <script src="js/article.js"></script>
+</body>
+</html>

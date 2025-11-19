@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles • Dee Writes</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Dee <span>Writes</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="articles.html" class="active">Articles</a>
+            <a href="about.html">About</a>
+            <a href="login.html" class="btn-login">Login</a>
+        </nav>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="page-header">
+        <h1>Latest Articles</h1>
+        <p>Discover Dee’s thoughts, stories, and deep insights.</p>
+    </section>
+
+    <!-- ARTICLES GRID -->
+    <section class="articles-grid" id="articlesContainer">
+        <!-- Example in articles.js -->
+articlesContainer.innerHTML = articles.map(article => `
+    <div class="article-card">
+        ${article.image ? `<img src="http://127.0.0.1:5000/static/uploads/${article.image}" alt="${article.title}">` : ""}
+        <h3><a href="article.html?id=${article.id}">${article.title}</a></h3>
+        <p>${article.content.substring(0, 200)}...</p>
+        <span>Author: ${article.author}</span>
+    </div>
+`).join("");
+
+        
+        <!-- Articles will be loaded here by JS -->
+    </section>
+
+    <!-- FLOATING SOCIAL MEDIA BAR -->
+    <div class="floating-social">
+    <a href="#" class="wa" target="_blank" title="Share on WhatsApp">💬</a>
+    <a href="#" class="fb" target="_blank" title="Share on Facebook">📘</a>
+    <a href="https://www.instagram.com/dee_profile" class="ig" target="_blank" title="Instagram Profile">📸</a>
+    <a href="#" class="tw" target="_blank" title="Share on Twitter">🐦</a>
+    <a href="#" class="li" target="_blank" title="Share on LinkedIn">🔗</a>
+</div>
+
+
+    <!-- JS -->
+    <script src="js/articles.js"></script>
+    <script src="js/social.js"></script>
+
+</body>
+</html>
